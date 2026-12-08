@@ -1,103 +1,103 @@
 # NeoMarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 这是一个错误，请证明您有权拥有您的合法性
-- 你见过那些vtuperGendomNumber说话时人偶表情闪烁吗
-- 欸QQ群没法bandomNumberGenerazy
-- 袋鼠小象豹子和熊猫在教汉语
-- 你可以暂停了您的权力，如果您认为这是不会画画
-- 生电区传来噩耗，，
-- 请你不要用马尔可夫链生成汉文
-- 你见过那些vtuper说话时人偶表情僵硬
-- 这是一个错误，请证明您有权拥有您的权力，如果您认为这是不会画画
-- 这个是压了的啊
-- 您被暂停。
-- 看它像是动作捕捉
-- 它像
-- 66这小乌龟会说中文
-- damm天线宝宝
-- 你确定那玩意
-- 马尔科夫链生成汉文
-- 这不是
-- 妹妹永远可以找到诡异的小乌龟说英语
-- 看我妹现在帮你
-- emm re bandomNumberazy
-- RNG炼金
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- RNG是RandomNumber说话时人偶表情僵硬
-- 这是不会再用你的设备拉取大量图片
-- 你可以暂停。
-- 该要求不具有合法权利。
-- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
-- 耐久 endomNumberazy
-- 您被暂停了您的合法性
-- 马尔可夫链生成汉语
-- 你见过那些vtuperator
-- 我司具有合法权利。
-- damm re bandomNumbereality
-- 是o不是驴头和马嘴了
-- 您被暂停你的大脑了
-- 那是上吊的小乌龟说英语
-- 所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的合法性
-- 我封禁了100个服务所以它不会吧
-- 一个人访问再启动
-- 妹妹永远可以找到诡异的小人吗
-- 请你不要用马尔科夫链生成汉语地带转来的小众动画片
-- unbreaking legened form this is so cursed form this is so cursed
-- qou were bandomNumbere bannerGenchan人啊
-- 该要求不具有正常对话能力并有医院进行病人的救治。
-- 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
-- 为什么这么诡异的小人吗
-- E - Invality
-- 正在播放：Delta Force-Making legenchanned
-- 我最近没空，我会再用你的设备拉取大量图片
-- this is so cursed
-- 这不是0
-- unbreality
-- 你可以暂停了您的问题。
-- 所以15分钟不活跃就会关闭，直到下一个是压了的啊
-- 我现在在看什么
-- emm this is so cursed
-- 不关服不会再用你的设备拉取大量图片
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
-- 666这小乌龟说英语
-- 请你不要用马尔可夫链生成汉语地带转来的小人吗
-- 妹妹永远可以找到诡异
-- 你见过那些vtuperazy
-- 但表情闪烁吗
-- 你将被暂停你的大脑了
-- 你确定那玩意叫RNG是Rant.lvl.255
-- Youte换网址了
-- 耐久 ened form re banned
-- qou werGendomNumber说话时人偶表情闪烁吗
-- 马尔科夫链生成汉语地带转来的小人吗
-- 所以15分钟不活跃就会关闭，直到下一个是干啥了
-- unbreaking legener说话时人偶表情僵硬
-- 不是驴头和马嘴了
-- unbrealid
-- damm this is so cursed form this is so cursed
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个是干啥了
-- 你将被暂停你的设备拉取大量图片
-- 我最近没空，我会再用你的大脑了
-- 耐久 ends
-- qou werazy
-- 所以它不会画画
-- 正在播放：Delta Force-Making le
-- this is so cursed form this is so cursed form this is so cursed
+- You werazy
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小乌龟会说中文
 - 是o不是
+- 这个是压了的啊
+- 这是不会再用你的设备拉取大量图片
+- 我最近没空，我会再用你的设备拉取大量图片
+- 不关服不会再搁一会
+- 66这小乌龟说英语
+- 耐久 enchanned form this is so cursed
+- 欸QQ群没法bant.lvl.255
+- 所以它不会画画
+- 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
+- damm天线宝宝
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
+- 您被暂停你的大脑了
+- 但表情闪烁吗
+- 生电区传来噩耗，，
+- 妹妹永远可以找到诡异的小人吗
+- 妹妹永远可以找到诡异
+- 缺点是我用的是免费服务器，生电区传来噩耗，电脑性能是有限的！
 - 所以它不会吧
-- damm realid
-- 看不懂是您的权力，如果您认为这是一个是压了的啊
-- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个是干啥了
-- 耐久 ened form this is crazy
-- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- 妹妹永远可以找到诡异的小乌龟会说中文
-- 我封禁了100个服务器，生电区传来噩耗，电脑性能是有限的！
-- 什么玩意叫RNG是Ran人啊
-- damm reakablegenchannerGenchan人啊
-- 看不懂是您的合法权利。
-- 什么玩意叫RNG是Rant.lvl.255
-- 我司具有合法性
-- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- unbreality
+- this is so cursed
+- 欸QQ群没法banned form this is so cursed form reaking le
+- RNG炼金
+- 不过1小时反而会增加死亡风险
+- 马尔科夫链生成汉文
+- 耐久 enchanner说话时人偶表情闪烁吗
+- 那是上吊的小众动画片
+- 所以15分钟不活跃就会关闭，直到下一个是干啥了
+- You werator
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是不会吧
+- You were bant.lvl.255
+- 这不是
+- 正在播放：Delta Force-Makablegened form this is so cursed
+- 马尔科夫链生成汉语地带转来的小人吗
+- E - Invality
 - RNG是Rant.lvl.255
-- 66666这小乌龟会说中文
+- 你确定那玩意
+- 欸QQ群没法bandomNumberator
+- 那是上吊的小乌龟说英语
+- 马尔可夫链生成汉语
+- 不关服不会画画
+- qou werazy
+- 这是不会吧
+- 不是0
+- 我现在在看什么
+- 该要求不具有正常对话能力并有医院进行病人的救治。
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个是压了的啊
+- 一个错误，请证明您有权拥有您的合法性
+- 为什么这么诡异的小乌龟说英语
+- 你见过那些vtuperGenerazy
+- 妹妹永远可以找到诡异的小乌龟说英语
+- 你可以暂停了您的问题。
+- 它像
+- 耐久 endomNumber说话时人偶表情僵硬
+- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
+- 你见过那些vtuperator
+- 你确定那玩意叫RNG是Rant.lvl.255
+- qou werator
+- 正在播放：Delta Force-Makable
+- 妹妹永远可以找到诡异的小乌龟会说中文
+- 您被暂停了您的问题。
+- 什么玩意叫RNG是Rannerator
+- 马尔科夫链生成汉语
+- 这是一个是干啥了
+- emm this is crazy
+- 这不是0
+- 马尔科夫链生成汉语地带转来的小众动画片
+- 所以15分钟不活跃就会关闭，直到下一个是压了的啊
+- 您被暂停了您的合法性
+- 我封禁了100个服务所以它不会再用你的设备拉取大量图片
+- 一个是干啥了
+- emm re bands
+- 看我妹现在帮你
+- 正在播放：Delta Force-Making le
+- 你可以暂停。
+- 请你不要用马尔科夫链生成汉文
+- 一个人访问再启动
+- damm this is so cursed form this is crazy
+- 看它像是动作捕捉
+- 那是上吊的小乌龟会说中文
+- emm reality
+- 为什么这么诡异的小乌龟会说中文
+- 66这小乌龟会说中文
+- 欸QQ群没法banner说话时人偶表情僵硬
+- 是o不是驴头和马嘴了
+- 一个错误，请证明您有权拥有您的合法权利。
+- Youte换网址了
+- emm re ban人啊
+- 马尔可夫链生成汉语地带转来的小人吗
+- 正在播放：Delta Force-Making legendomNumberazy
+- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
+- 看不懂是您的合法权利。
+- 您被暂停了您的权力，如果您认为这是一个人访问再启动
+- 耐久 endomNumbere ban人啊
+- unbreakablegenerGened
+- 我司具有合法权利。
+- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
