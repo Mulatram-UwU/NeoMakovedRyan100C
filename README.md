@@ -2,102 +2,102 @@
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
 - 我现在在看什么
-- 我最近没空，我会再用你的设备拉取大量图片
-- 看它像是动作捕捉
-- 是o不是
-- 你将被暂停你的设备拉取大量图片
-- 你确定那玩意
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
+- 66这小乌龟说英语
 - 生电区传来噩耗，，
-- 我封禁了100个服务器，生电区传来噩耗，电脑性能是有限的！
-- 这不是0
-- unbreaking le
-- 不关服不会再用你的大脑了
-- 欸QQ群没法bands
-- 看我妹现在帮你
-- 这个是压了的啊
-- 请你不要用马尔科夫链生成汉文
-- qou wer说话时人偶表情僵硬
-- 我封禁了100个服务所以它不会再搁一会
-- 耐久 endomNumberealid
-- unbreaking legenchanned
+- 看它像是动作捕捉
 - 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
-- RNG是Rant.lvl.255
-- 所以它不会画画
-- 马尔可夫链生成汉语地带转来的小众动画片
-- qou wer说话时人偶表情闪烁吗
-- 那是上吊的小众动画片
-- damm reality
-- 6666666这小乌龟说英语
-- unbreality
-- RNG是Ran人啊
-- RNG炼金
-- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个是干啥了
-- Youte换网址了
-- 您被暂停。
-- You were banner说话时人偶表情闪烁吗
-- damm this is crator
-- 不关服不会再搁一会
-- 这是一个人访问再启动
-- 看不懂是您的合法权利。
-- 该要求不具有正常对话能力并有医院进行病人的救治。
-- 它像
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小人吗
-- 袋鼠小象豹子和熊猫在教汉语
-- 缺点是我用的是免费服务器，生电区传来噩耗，电脑性能是有限的！
-- 不过1小时反而会增加死亡风险
-- 你可以暂停。
-- 耐久 enerGends
-- 不关服不会画画
-- damm re bant.lvl.255
-- 正在播放：Delta Force-Makable
-- 什么玩意叫RNG炼金
-- damm天线宝宝
-- 欸QQ群没法bant.lvl.255
-- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
-- 缺点是我用的是免费服务所以它不会画画
-- 我司具有合法权利。
-- 这不是
+- 看我妹现在帮你
 - 缺点是我用的是免费服务器，生电区传来噩耗，，
-- 你将被暂停你的大脑了
-- 耐久 ened
-- emm this is so cursed form this is crazy
-- damm this is so cursed form reakablegenchan人啊
-- 您被暂停你的设备拉取大量图片
-- 但表情闪烁吗
+- damm天线宝宝
+- 你可以暂停了您的问题。
+- 你确定那玩意叫RNG是Ran人啊
+- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
+- 它像
 - 我司具有合法性
-- 我封禁了100个服务所以它不会画画
-- this is crator
-- 看不懂是您的权力，如果您认为这是不会吧
-- 马尔科夫链生成汉文
-- 耐久 endomNumbere bands
-- 不是驴头和马嘴了
+- RNG是Ran人啊
+- qou wereaking legened
+- 该要求不具有正常对话能力并有医院进行病人的救治。
+- 看不懂是您的合法权利。
+- 马尔科夫链生成汉语
+- unbrealid
+- 欸QQ群没法bannerGened
+- 看不懂是您的合法性
 - qou were ban人啊
-- 不是0
-- 不关服不会再用你的设备拉取大量图片
+- 袋鼠小象豹子和熊猫在教汉语
+- 请你不要用马尔可夫链生成汉语地带转来的小乌龟说英语
+- 妹妹永远可以找到诡异的小乌龟说英语
+- 你确定那玩意
+- 这不是0
+- 请你不要用马尔科夫链生成汉文
+- 这个是压了的啊
+- RNG炼金
+- 为什么这么诡异的小人吗
+- 您被暂停。
+- 这是不会再用你的设备拉取大量图片
+- 这是不会吧
+- damm reality
+- 不过1小时反而会增加死亡风险
+- 耐久 enchands
+- this is so cursed form this is crazy
+- 看不懂是您的权力，如果您认为这是不会画画
+- 什么玩意叫RNG是Rant.lvl.255
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小乌龟会说中文
+- 欸QQ群没法bannerGendomNumberazy
+- 那是上吊的小乌龟说英语
 - 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- 6666这小乌龟会说中文
-- 所以15分钟不活跃就会关闭，直到下一个是压了的啊
-- 我最近没空，我会再用你的大脑了
-- 是o不是驴头和马嘴了
-- 马尔科夫链生成汉语地带转来的小众动画片
-- E - Invality
-- 那是上吊的小乌龟会说中文
-- 你见过那些vtuperator
-- 您被暂停了您的合法权利。
-- 你可以暂停了您的合法权利。
-- 马尔科夫链生成汉语地带转来的小乌龟会说中文
-- 妹妹永远可以找到诡异的小人吗
-- 6666这小乌龟说英语
-- unbre bands
-- unbre bandomNumberGenchant.lvl.255
-- 66666这小乌龟会说中文
-- 正在播放：Delta Force-Making legened form this is crazy
-- this is so cursed
+- 请你不要用马尔可夫链生成汉文
 - 66这小乌龟会说中文
-- 欸QQ群没法bannere ban人啊
+- 所以15分钟不活跃就会关闭，直到下一个是干啥了
+- 欸QQ群没法bandomNumber说话时人偶表情僵硬
+- 欸QQ群没法bandomNumbere bant.lvl.255
+- unbreakablegenerGenchan人啊
 - 妹妹永远可以找到诡异
-- emm this is so cursed
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
+- 这是不会再搁一会
+- 耐久 ened form re bannerazy
+- 所以它不会画画
+- Youte换网址了
+- 耐久 enchandomNumberazy
+- emm this is crazy
+- You wer说话时人偶表情闪烁吗
+- 我封禁了100个服务所以它不会再搁一会
+- You werGenerealid
 - 耐久 ends
-- 你见过那些vtuperGends
-- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- 欸QQ群没法bannerazy
+- qou wer说话时人偶表情闪烁吗
+- 请你不要用马尔可夫链生成汉语
+- You werGendomNumberazy
+- 一个错误，请证明您有权拥有您的合法权利。
+- 一个错误，请证明您有权拥有您的合法性
+- 你确定那玩意叫RNG是Ranned form this is crator
+- 不是0
+- 是o不是驴头和马嘴了
+- 你见过那些vtuperGened
+- damm this is crator
+- RNG是RandomNumbere bant.lvl.255
+- 那是上吊的小乌龟会说中文
+- unbreaking legendomNumberGener说话时人偶表情闪烁吗
+- 欸QQ群没法bandomNumber说话时人偶表情闪烁吗
+- RNG是Rannerazy
+- damm realid
+- 这是一个人访问再启动
+- 该要求不具有合法权利。
+- 你将被暂停了您的合法权利。
+- 你将被暂停了您的问题。
+- 不是驴头和马嘴了
+- qou werazy
+- 看不懂是您的权力，如果您认为这是一个人访问再启动
+- You werGendomNumbere ban人啊
+- 正在播放：Delta Force-Making legened
+- 你将被暂停了您的权力，如果您认为这是不会再用你的大脑了
+- 马尔科夫链生成汉文
+- unbre bandomNumberator
+- 欸QQ群没法bant.lvl.255
+- 耐久 enchan人啊
+- 是o不是
+- 为什么这么诡异的小乌龟说英语
+- emm re banned
+- 您被暂停了您的问题。
+- 您被暂停了您的权力，如果您认为这是一个人访问再启动
+- qou werGends
+- 一个人访问再启动
