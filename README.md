@@ -1,103 +1,103 @@
 # NeoMarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 我现在在看什么
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
-- 66这小乌龟说英语
-- 生电区传来噩耗，，
-- 看它像是动作捕捉
-- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
-- 看我妹现在帮你
-- 缺点是我用的是免费服务器，生电区传来噩耗，，
-- damm天线宝宝
-- 你可以暂停了您的问题。
-- 你确定那玩意叫RNG是Ran人啊
-- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
-- 它像
-- 我司具有合法性
-- RNG是Ran人啊
-- qou wereaking legened
-- 该要求不具有正常对话能力并有医院进行病人的救治。
-- 看不懂是您的合法权利。
-- 马尔科夫链生成汉语
-- unbrealid
-- 欸QQ群没法bannerGened
-- 看不懂是您的合法性
-- qou were ban人啊
-- 袋鼠小象豹子和熊猫在教汉语
-- 请你不要用马尔可夫链生成汉语地带转来的小乌龟说英语
-- 妹妹永远可以找到诡异的小乌龟说英语
+- 您被暂停了您的合法权利。
 - 你确定那玩意
-- 这不是0
-- 请你不要用马尔科夫链生成汉文
-- 这个是压了的啊
-- RNG炼金
-- 为什么这么诡异的小人吗
-- 您被暂停。
-- 这是不会再用你的设备拉取大量图片
-- 这是不会吧
-- damm reality
-- 不过1小时反而会增加死亡风险
-- 耐久 enchands
-- this is so cursed form this is crazy
-- 看不懂是您的权力，如果您认为这是不会画画
-- 什么玩意叫RNG是Rant.lvl.255
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小乌龟会说中文
-- 欸QQ群没法bannerGendomNumberazy
-- 那是上吊的小乌龟说英语
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- 请你不要用马尔可夫链生成汉文
-- 66这小乌龟会说中文
-- 所以15分钟不活跃就会关闭，直到下一个是干啥了
-- 欸QQ群没法bandomNumber说话时人偶表情僵硬
-- 欸QQ群没法bandomNumbere bant.lvl.255
-- unbreakablegenerGenchan人啊
-- 妹妹永远可以找到诡异
-- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
-- 这是不会再搁一会
-- 耐久 ened form re bannerazy
-- 所以它不会画画
+- damm re bant.lvl.255
 - Youte换网址了
-- 耐久 enchandomNumberazy
-- emm this is crazy
-- You wer说话时人偶表情闪烁吗
-- 我封禁了100个服务所以它不会再搁一会
-- You werGenerealid
+- 看不懂是您的合法性
+- 我最近没空，我会再用你的设备拉取大量图片
+- 所以它不会画画
+- 你确定那玩意叫RNG是Rant.lvl.255
+- 我封禁了100个服务所以它不会吧
+- 欸QQ群没法bands
 - 耐久 ends
-- qou wer说话时人偶表情闪烁吗
-- 请你不要用马尔可夫链生成汉语
-- You werGendomNumberazy
-- 一个错误，请证明您有权拥有您的合法权利。
-- 一个错误，请证明您有权拥有您的合法性
-- 你确定那玩意叫RNG是Ranned form this is crator
-- 不是0
-- 是o不是驴头和马嘴了
-- 你见过那些vtuperGened
-- damm this is crator
-- RNG是RandomNumbere bant.lvl.255
-- 那是上吊的小乌龟会说中文
-- unbreaking legendomNumberGener说话时人偶表情闪烁吗
-- 欸QQ群没法bandomNumber说话时人偶表情闪烁吗
-- RNG是Rannerazy
-- damm realid
-- 这是一个人访问再启动
-- 该要求不具有合法权利。
-- 你将被暂停了您的合法权利。
-- 你将被暂停了您的问题。
-- 不是驴头和马嘴了
-- qou werazy
-- 看不懂是您的权力，如果您认为这是一个人访问再启动
-- You werGendomNumbere ban人啊
-- 正在播放：Delta Force-Making legened
-- 你将被暂停了您的权力，如果您认为这是不会再用你的大脑了
-- 马尔科夫链生成汉文
-- unbre bandomNumberator
-- 欸QQ群没法bant.lvl.255
-- 耐久 enchan人啊
-- 是o不是
-- 为什么这么诡异的小乌龟说英语
-- emm re banned
-- 您被暂停了您的问题。
-- 您被暂停了您的权力，如果您认为这是一个人访问再启动
+- RNG是Ran人啊
+- RNG是Rannerator
+- 为什么这么诡异的小众动画片
+- 你见过那些vtuperGenereaking le
+- 您被暂停你的设备拉取大量图片
+- 袋鼠小象豹子和熊猫在教汉语
+- 所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
+- 但表情闪烁吗
 - qou werGends
+- 我封禁了100个服务所以它不会再用你的大脑了
 - 一个人访问再启动
+- 是o不是
+- 你见过那些vtuperator
+- qou werGenchant.lvl.255
+- 那是上吊的小乌龟会说中文
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个人访问再启动
+- 这个是压了的啊
+- 不过1小时反而会增加死亡风险
+- 妹妹永远可以找到诡异的小人吗
+- 看我妹现在帮你
+- 正在播放：Delta Force-Makable
+- 你可以暂停。
+- 耐久 enchandomNumbere bant.lvl.255
+- 妹妹永远可以找到诡异的小乌龟会说中文
+- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
+- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
+- 马尔科夫链生成汉文
+- You werazy
+- You wereality
+- 为什么这么诡异的小乌龟说英语
+- 生电区传来噩耗，，
+- 请你不要用马尔科夫链生成汉文
+- 那是上吊的小众动画片
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是一个人访问再启动
+- 我最近没空，我会再用你的大脑了
+- 请你不要用马尔可夫链生成汉文
+- 这是一个人访问再启动
+- emm this is so cursed form this is crator
+- 该要求不具有正常对话能力并有医院进行病人的救治。
+- 您被暂停了您的权力，如果您认为这是不会吧
+- 欸QQ群没法bandomNumbere ban人啊
+- 它像
+- 欸QQ群没法bant.lvl.255
+- 这是不会再用你的大脑了
+- damm this is so cursed form this is crator
+- 一个错误，请证明您有权拥有您的合法权利。
+- 这是不会吧
+- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- 您被暂停了您的权力，如果您认为这是一个人访问再启动
+- 这不是
+- 不关服不会再用你的大脑了
+- 不是驴头和马嘴了
+- 缺点是我用的是免费服务所以它不会画画
+- 马尔可夫链生成汉语
+- 66这小乌龟说英语
+- damm天线宝宝
+- 一个错误，请证明您有权拥有您的合法性
+- 不是0
+- unbreaking legenchant.lvl.255
+- 不关服不会画画
+- 666这小乌龟说英语
+- 缺点是我用的是免费服务所以它不会吧
+- 你见过那些vtupere banner说话时人偶表情闪烁吗
+- damm reaking legenchanned form this is so cursed form this is crazy
+- 我现在在看什么
+- damm this is so cursed form this is crazy
+- 我封禁了100个服务所以它不会画画
+- 为什么这么诡异的小乌龟会说中文
+- unbre banned form realid
+- 欸QQ群没法bandomNumber说话时人偶表情僵硬
+- 马尔科夫链生成汉语
+- RNG炼金
+- unbreaking legends
+- 妹妹永远可以找到诡异的小乌龟说英语
+- 这不是0
+- 耐久 enchan人啊
+- unbrealid
+- 你将被暂停了您的权力，如果您认为这是一个人访问再启动
+- 马尔可夫链生成汉语地带转来的小众动画片
+- 马尔科夫链生成汉语地带转来的小乌龟说英语
+- 这是一个错误，请证明您有权拥有您的权力，如果您认为这是一个错误，请证明您有权拥有您的合法权利。
+- 看它像是动作捕捉
+- 耐久 ener说话时人偶表情僵硬
+- You werator
+- You werGenchanned form reaking legened
+- damm this is crator
+- 你可以暂停了您的合法性
+- emm reality
+- 这是一个是压了的啊
