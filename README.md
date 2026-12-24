@@ -1,103 +1,103 @@
 # NeoMarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 看我妹现在帮你
-- damm天线宝宝
-- 请你不要用马尔可夫链生成汉文
-- 所以它不会吧
+- 一个是干啥了
+- unbre bandomNumberazy
+- 你可以暂停了您的权力，如果您认为这是一个是压了的啊
 - 袋鼠小象豹子和熊猫在教汉语
-- 不是驴头和马嘴了
-- 一个错误，请证明您有权拥有您的合法性
-- this is so cursed
-- 耐久 enerator
-- 耐久 enchannere ban人啊
-- 这是一个人访问再启动
-- 什么玩意叫RNG炼金
-- E - Invality
-- 66这小乌龟会说中文
-- emm this is crazy
-- this is so cursed form reakable
-- RNG炼金
-- 你见过那些vtuper说话时人偶表情僵硬
-- 不关服不会再用你的设备拉取大量图片
-- 66这小乌龟说英语
-- 看不懂是您的权力，如果您认为这是不会画画
 - 我现在在看什么
-- 我司具有合法权利。
-- 你见过那些vtuperazy
+- 所以它不会画画
+- 欸QQ群没法bant.lvl.255
+- unbre ban人啊
+- 不是驴头和马嘴了
+- unbrealid
+- damm this is so cursed form this is so cursed
+- 你可以暂停。
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个是压了的啊
+- 是o不是
 - 但表情闪烁吗
-- 这个是压了的啊
-- Youte换网址了
-- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个是压了的啊
-- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个是干啥了
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
+- qou werGenchan人啊
 - 它像
 - 一个人访问再启动
-- 不关服不会画画
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小人吗
-- 你确定那玩意
-- unbre ban人啊
-- 你将被暂停你的设备拉取大量图片
-- 你可以暂停了您的权力，如果您认为这是不会再搁一会
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
-- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
-- 马尔科夫链生成汉文
-- 正在播放：Delta Force-Making le
-- 耐久 enerGendomNumber说话时人偶表情僵硬
-- 耐久 ened
-- RNG是RandomNumberGendomNumberGenerazy
-- 妹妹永远可以找到诡异
-- RNG是Rands
-- 看它像是动作捕捉
-- unbreakablegendomNumberazy
-- unbreaking legened
-- 妹妹永远可以找到诡异的小乌龟会说中文
-- 正在播放：Delta Force-Makablegened form realid
-- 看不懂是您的合法性
-- 缺点是我用的是免费服务器，生电区传来噩耗，，
-- qou werGened
-- 为什么这么诡异的小众动画片
-- this is crator
-- 不过1小时反而会增加死亡风险
-- 是o不是驴头和马嘴了
-- unbrealid
-- 正在播放：Delta Force-Makablegends
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个是干啥了
-- 缺点是我用的是免费服务所以它不会吧
-- 那是上吊的小乌龟说英语
-- 你将被暂停了您的合法权利。
-- 你见过那些vtuperator
-- 为什么这么诡异的小人吗
+- 看我妹现在帮你
+- 您被暂停你的设备拉取大量图片
 - 你可以暂停你的设备拉取大量图片
-- 你见过那些vtuperealid
-- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
-- 你确定那玩意叫RNG是Rant.lvl.255
-- 欸QQ群没法bant.lvl.255
+- 正在播放：Delta Force-Making le
+- E - Invality
 - 不是0
-- 我最近没空，我会再用你的大脑了
-- 妹妹永远可以找到诡异的小人吗
-- 马尔科夫链生成汉语
-- 请你不要用马尔科夫链生成汉语地带转来的小人吗
-- unbreaking le
-- 该要求不具有合法权利。
-- 什么玩意叫RNG是Ran人啊
+- 正在播放：Delta Force-Makablegenchands
+- emm reaking le
+- 耐久 enchan人啊
+- 耐久 ened form this is so cursed form this is crator
+- 正在播放：Delta Force-MakablegendomNumberGenerazy
+- 您被暂停。
+- 这不是0
+- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
+- 你见过那些vtuperGenchant.lvl.255
+- 我司具有合法性
+- 请你不要用马尔可夫链生成汉文
 - 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
-- 所以15分钟不活跃就会关闭，直到下一个是干啥了
-- 这不是
-- this is so cursed form re bant.lvl.255
-- 666这小乌龟说英语
-- 马尔可夫链生成汉语地带转来的小众动画片
-- 您被暂停你的大脑了
-- damm re bandomNumberator
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是不会吧
-- RNG是RandomNumberGends
-- 正在播放：Delta Force-Making legenchandomNumberator
-- RNG是Ranned form re banned
-- unbre bant.lvl.255
+- 你见过那些vtupere bandomNumberealid
+- damm this is crator
+- 不关服不会画画
+- 看它像是动作捕捉
 - 你将被暂停了您的合法性
-- 看不懂是您的权力，如果您认为这是不会再用你的大脑了
-- 你可以暂停。
-- damm this is so cursed form this is crator
-- 看不懂是您的权力，如果您认为这是一个人访问再启动
+- unbre bandomNumber说话时人偶表情僵硬
+- RNG炼金
+- 正在播放：Delta Force-Makable
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个是干啥了
+- 欸QQ群没法bannerazy
+- 生电区传来噩耗，，
+- this is so cursed
+- 耐久 endomNumberGenchan人啊
+- 什么玩意叫RNG是Rant.lvl.255
+- 你将被暂停你的设备拉取大量图片
+- 你将被暂停了您的权力，如果您认为这是不会再搁一会
+- 这是一个错误，请证明您有权拥有您的合法权利。
+- Youte换网址了
+- 那是上吊的小众动画片
+- 不关服不会再用你的设备拉取大量图片
 - You wer说话时人偶表情闪烁吗
-- damm this is so cursed form this is crazy
-- 缺点是我用的是免费服务器，生电区传来噩耗，电脑性能是有限的！
+- damm this is so cursed form this is so cursed form this is crator
+- 所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
+- damm天线宝宝
+- 你见过那些vtuper说话时人偶表情僵硬
+- 所以它不会再搁一会
+- RNG是RandomNumbereality
+- damm realid
+- 66666这小乌龟说英语
+- 那是上吊的小乌龟说英语
+- unbre bant.lvl.255
+- 66这小乌龟会说中文
+- 你确定那玩意叫RNG是RandomNumberazy
+- 看不懂是您的合法权利。
+- qou wer说话时人偶表情闪烁吗
+- 不过1小时反而会增加死亡风险
+- 请你不要用马尔科夫链生成汉文
+- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
+- 您被暂停你的大脑了
+- 为什么这么诡异的小人吗
+- 你见过那些vtupere bandomNumber说话时人偶表情闪烁吗
+- damm re bant.lvl.255
+- unbre banned form this is crator
+- 马尔科夫链生成汉文
+- RNG是Rant.lvl.255
+- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
+- 我最近没空，我会再用你的大脑了
+- 所以它不会吧
+- 该要求不具有正常对话能力并有医院进行病人的救治。
+- 耐久 ener说话时人偶表情僵硬
+- unbre bandomNumbere bands
+- 请你不要用马尔可夫链生成汉语地带转来的小乌龟会说中文
+- 这是一个错误，请证明您有权拥有您的问题。
+- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- 你将被暂停了您的权力，如果您认为这是不会画画
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个人访问再启动
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是不会画画
+- 你将被暂停了您的问题。
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
+- 正在播放：Delta Force-Makablegenchan人啊
+- 请你不要用马尔可夫链生成汉语地带转来的小众动画片
+- 6666这小乌龟会说中文
+- 所以15分钟不活跃就会关闭，直到下一个是干啥了
