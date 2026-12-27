@@ -1,103 +1,103 @@
 # NeoMarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 您被暂停你的设备拉取大量图片
-- 妹妹永远可以找到诡异
-- 袋鼠小象豹子和熊猫在教汉语
-- qou wer说话时人偶表情僵硬
-- 你可以暂停。
-- 正在播放：Delta Force-Makable
-- 我司具有合法性
-- damm天线宝宝
-- 什么玩意叫RNG是Ran人啊
-- 看不懂是您的权力，如果您认为这是不会再搁一会
-- 请你不要用马尔科夫链生成汉文
-- 这不是
-- 你可以暂停了您的合法权利。
-- 是o不是
+- 你可以暂停了您的问题。
 - damm this is crator
-- 马尔科夫链生成汉文
-- 那是上吊的小乌龟会说中文
-- 不关服不会画画
-- 不过1小时反而会增加死亡风险
-- emm this is crazy
-- 缺点是我用的是免费服务器，生电区传来噩耗，，
-- 您被暂停。
-- 不关服不会再用你的大脑了
-- 欸QQ群没法bant.lvl.255
-- RNG是Ran人啊
-- 我现在在看什么
-- 欸QQ群没法bands
-- 耐久 endomNumbereaking le
-- 6666这小乌龟说英语
-- 生电区传来噩耗，，
-- 耐久 enerGenchan人啊
-- 这个是压了的啊
-- 所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是不会再用你的设备拉取大量图片
-- 你确定那玩意
 - E - Invality
-- 66666这小乌龟说英语
-- 一个错误，请证明您有权拥有您的合法性
-- 那是上吊的小众动画片
 - 该要求不具有合法权利。
-- You wereaking legendomNumberazy
-- 正在播放：Delta Force-Making le
-- 看我妹现在帮你
-- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- 这不是0
-- 但表情闪烁吗
-- 你可以暂停了您的权力，如果您认为这是一个错误，请证明您有权拥有您的权力，如果您认为这是不会画画
-- 你见过那些vtuperGened
-- 请你不要用马尔科夫链生成汉语地带转来的小乌龟说英语
-- this is crator
-- 什么玩意叫RNG是Ranned
-- 你确定那玩意叫RNG是Rant.lvl.255
-- 不关服不会再用你的设备拉取大量图片
-- 正在播放：Delta Force-MakablegendomNumberazy
-- 耐久 ened form reakablegenchant.lvl.255
-- 看它像是动作捕捉
-- 不是驴头和马嘴了
-- damm this is so cursed form reality
-- You werator
-- You werGenerator
-- 耐久 enchanned form this is crazy
-- 我司具有合法权利。
+- 这是一个人访问再启动
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的问题。
+- qou wereaking legenchannerazy
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
+- 缺点是我用的是免费服务所以它不会吧
+- 请你不要用马尔科夫链生成汉语地带转来的小乌龟会说中文
+- RNG是Rands
+- 耐久 endomNumber说话时人偶表情闪烁吗
+- 看不懂是您的权力，如果您认为这是一个是干啥了
+- 66这小乌龟会说中文
+- unbreality
 - 一个人访问再启动
-- You wereaking legened
-- 一个错误，请证明您有权拥有您的问题。
-- unbreakablegendomNumberealid
-- 这是一个是干啥了
-- 你将被暂停了您的合法权利。
-- 正在播放：Delta Force-Making legenchands
-- emm this is crator
-- damm re bant.lvl.255
-- 看不懂是您的合法性
-- 正在播放：Delta Force-Making legener说话时人偶表情僵硬
-- 马尔科夫链生成汉语地带转来的小众动画片
-- 什么玩意叫RNG是Rands
+- damm re bands
 - Youte换网址了
-- RNG炼金
-- You wer说话时人偶表情闪烁吗
-- 你确定那玩意叫RNG是Ran人啊
-- 看不懂是您的合法权利。
-- 为什么这么诡异的小人吗
-- 你见过那些vtupereaking legenerGenchands
-- 我封禁了100个服务所以它不会吧
-- 我封禁了100个服务所以它不会再用你的大脑了
-- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
-- 一个错误，请证明您有权拥有您的权力，如果您认为这是一个错误，请证明您有权拥有您的合法权利。
-- 为什么这么诡异的小众动画片
-- 它像
-- 缺点是我用的是免费服务所以它不会画画
-- 你见过那些vtuperazy
-- You werGened form this is crazy
+- unbre banned form this is crator
+- 这是一个是干啥了
+- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
+- 请你不要用马尔科夫链生成汉文
+- 缺点是我用的是免费服务器，生电区传来噩耗，电脑性能是有限的！
+- 但表情闪烁吗
+- 是o不是
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小人吗
+- You wereaking le
+- 该要求不具有正常对话能力并有医院进行病人的救治。
+- 这是一个是压了的啊
+- 这个是压了的啊
+- 妹妹永远可以找到诡异
+- 欸QQ群没法bandomNumberGenerazy
+- 耐久 enchan人啊
+- 您被暂停你的设备拉取大量图片
+- 马尔科夫链生成汉文
+- 所以它不会吧
+- this is so cursed
 - 所以它不会画画
-- 马尔科夫链生成汉语地带转来的小乌龟说英语
-- 不是0
-- 你见过那些vtuperGenchandomNumberator
-- 这是不会再搁一会
-- 不关服不会再搁一会
-- 那是上吊的小乌龟说英语
-- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- 你确定那玩意叫RNG是RandomNumberazy
+- qou werazy
+- 看它像是动作捕捉
+- unbre ban人啊
+- 你将被暂停了您的问题。
+- 所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是一个是干啥了
+- 什么玩意叫RNG炼金
+- 请你不要用马尔可夫链生成汉文
+- damm天线宝宝
+- 正在播放：Delta Force-Making legenerGenere bant.lvl.255
+- 袋鼠小象豹子和熊猫在教汉语
+- 你确定那玩意
+- 那是上吊的小众动画片
+- 正在播放：Delta Force-Making legenchannerazy
+- damm this is so cursed form this is crazy
+- 是o不是驴头和马嘴了
+- 这不是0
+- 你可以暂停你的设备拉取大量图片
 - 耐久 ened
+- 不是驴头和马嘴了
+- 看我妹现在帮你
+- 你见过那些vtupereality
+- 欸QQ群没法bant.lvl.255
+- 我司具有合法权利。
+- 欸QQ群没法bannerazy
+- damm realid
+- 为什么这么诡异的小乌龟会说中文
+- emm this is crazy
+- 正在播放：Delta Force-Makablegenerazy
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个是压了的啊
+- RNG是Ran人啊
+- 不关服不会画画
+- 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
+- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
+- 请你不要用马尔可夫链生成汉语
+- 我最近没空，我会再用你的大脑了
+- RNG炼金
+- unbreaking legenchannereaking legenchands
+- 看不懂是您的权力，如果您认为这是不会再用你的设备拉取大量图片
+- 您被暂停了您的权力，如果您认为这是一个错误，请证明您有权拥有您的权力，如果您认为这是一个人访问再启动
+- 那是上吊的小乌龟说英语
+- 看不懂是您的权力，如果您认为这是一个错误，请证明您有权拥有您的权力，如果您认为这是一个错误，请证明您有权拥有您的问题。
+- unbre bandomNumber说话时人偶表情僵硬
+- 6666这小乌龟说英语
+- 66666这小乌龟会说中文
+- 马尔可夫链生成汉语地带转来的小众动画片
+- 不过1小时反而会增加死亡风险
+- 一个错误，请证明您有权拥有您的问题。
+- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- 不关服不会再用你的大脑了
+- this is so cursed form this is so cursed
+- 您被暂停了您的权力，如果您认为这是不会吧
+- 它像
+- You wer说话时人偶表情僵硬
+- 您被暂停了您的问题。
+- unbre bant.lvl.255
+- 一个错误，请证明您有权拥有您的权力，如果您认为这是不会画画
+- 你见过那些vtuperator
+- 看不懂是您的合法权利。
+- 你可以暂停了您的权力，如果您认为这是不会再用你的设备拉取大量图片
+- 看不懂是您的权力，如果您认为这是一个错误，请证明您有权拥有您的权力，如果您认为这是一个错误，请证明您有权拥有您的合法性
+- 正在播放：Delta Force-Makable
+- 耐久 ends
