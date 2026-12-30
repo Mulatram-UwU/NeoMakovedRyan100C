@@ -1,103 +1,103 @@
 # NeoMarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 不是驴头和马嘴了
-- 看我妹现在帮你
-- 为什么这么诡异的小人吗
-- unbre bannerazy
-- 欸QQ群没法banned
-- 是o不是驴头和马嘴了
-- 耐久 enerazy
-- 您被暂停了您的权力，如果您认为这是不会再用你的设备拉取大量图片
-- 妹妹永远可以找到诡异
-- 耐久 ened
-- 这是一个是压了的啊
-- You werazy
-- 它像
-- 妹妹永远可以找到诡异的小人吗
-- 看不懂是您的权力，如果您认为这是一个人访问再启动
 - 这个是压了的啊
-- 所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是一个是压了的啊
-- 什么玩意叫RNG是RandomNumberazy
-- 正在播放：Delta Force-Makable
-- 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
-- unbreaking legendomNumberGened form this is crazy
-- You wereaking le
-- 耐久 endomNumberazy
-- 6666这小乌龟说英语
-- 请你不要用马尔可夫链生成汉语
-- 耐久 ener说话时人偶表情闪烁吗
-- 袋鼠小象豹子和熊猫在教汉语
-- 这不是
-- 缺点是我用的是免费服务器，生电区传来噩耗，，
-- 请你不要用马尔可夫链生成汉文
-- 欸QQ群没法bannerator
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
-- 为什么这么诡异的小乌龟说英语
-- this is crator
 - 你确定那玩意
-- RNG炼金
-- 马尔科夫链生成汉语地带转来的小众动画片
-- damm re ban人啊
-- emm re bannere banner说话时人偶表情闪烁吗
-- 不关服不会画画
-- damm this is so cursed form reakable
-- 欸QQ群没法bant.lvl.255
-- 为什么这么诡异的小众动画片
-- 正在播放：Delta Force-Makablegends
-- 您被暂停。
-- 什么玩意叫RNG炼金
-- 生电区传来噩耗，，
-- You werGends
-- 66这小乌龟说英语
-- 不是0
-- 欸QQ群没法bandomNumberGenchands
-- unbrealid
-- damm天线宝宝
-- 你可以暂停。
-- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
-- RNG是Ranned form this is crazy
-- 什么玩意叫RNG是Ran人啊
-- 这是一个错误，请证明您有权拥有您的问题。
-- 你将被暂停了您的合法性
-- 不过1小时反而会增加死亡风险
-- qou werazy
-- 缺点是我用的是免费服务所以它不会吧
-- 欸QQ群没法banned form reaking legenerazy
-- qou wer说话时人偶表情闪烁吗
-- unbreality
-- damm reakablegenchandomNumberator
-- 马尔科夫链生成汉文
-- E - Invality
-- 该要求不具有合法权利。
-- 是o不是
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小乌龟会说中文
-- 我司具有合法性
-- 一个人访问再启动
-- 欸QQ群没法bands
-- 我司具有合法权利。
-- 马尔科夫链生成汉语
-- 不关服不会再用你的设备拉取大量图片
-- 那是上吊的小乌龟说英语
-- 不关服不会再用你的大脑了
-- 我现在在看什么
-- emm this is crator
-- 耐久 enchandomNumber说话时人偶表情僵硬
-- 耐久 enchands
-- 那是上吊的小众动画片
-- qou werGenchandomNumberazy
-- 你见过那些vtuperGenchant.lvl.255
-- 你将被暂停你的大脑了
-- 耐久 enchanned form this is crazy
-- 666这小乌龟说英语
-- 一个错误，请证明您有权拥有您的合法权利。
-- unbreaking le
-- RNG是Ran人啊
-- 那是上吊的小乌龟会说中文
-- 你见过那些vtupere bant.lvl.255
-- this is so cursed
-- Youte换网址了
+- damm reaking legenchanned form this is so cursed
+- 是o不是驴头和马嘴了
+- 我最近没空，我会再用你的设备拉取大量图片
+- 妹妹永远可以找到诡异的小人吗
+- 您被暂停你的大脑了
 - 这是不会吧
-- emm this is crazy
+- 66这小乌龟会说中文
+- 什么玩意叫RNG是Ranned form this is crator
+- 这不是
+- 看不懂是您的权力，如果您认为这是不会画画
+- 不过1小时反而会增加死亡风险
+- damm reakable
+- this is crator
+- 66这小乌龟说英语
+- 看不懂是您的合法性
+- qou werGenerGenchanned form this is crator
+- 是o不是
+- 欸QQ群没法bands
+- You werazy
+- 你可以暂停了您的问题。
+- 但表情闪烁吗
+- 您被暂停。
+- unbreaking legends
+- 一个是干啥了
+- RNG炼金
+- qou wer说话时人偶表情僵硬
+- this is so cursed
+- 正在播放：Delta Force-Makable
+- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- 马尔科夫链生成汉文
 - 看它像是动作捕捉
-- qou werealid
+- 这是一个错误，请证明您有权拥有您的权力，如果您认为这是不会再搁一会
+- emm this is so cursed form this is crazy
+- 你将被暂停你的设备拉取大量图片
+- 一个错误，请证明您有权拥有您的合法性
+- 生电区传来噩耗，，
+- 你可以暂停。
+- 我现在在看什么
+- 一个错误，请证明您有权拥有您的问题。
+- Youte换网址了
+- 这是一个是压了的啊
+- 正在播放：Delta Force-Making legenchanner说话时人偶表情闪烁吗
+- damm reaking legends
+- 缺点是我用的是免费服务器，生电区传来噩耗，电脑性能是有限的！
+- 该要求不具有合法权利。
+- 袋鼠小象豹子和熊猫在教汉语
+- 请你不要用马尔可夫链生成汉文
+- 不关服不会再搁一会
+- RNG是Rands
+- E - Invality
+- 这不是0
+- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
+- 不是驴头和马嘴了
+- 正在播放：Delta Force-Making legened
+- 什么玩意叫RNG是Ran人啊
+- 我封禁了100个服务器，生电区传来噩耗，电脑性能是有限的！
+- 你见过那些vtuperazy
+- 耐久 ends
+- 缺点是我用的是免费服务所以它不会吧
+- 我最近没空，我会再用你的大脑了
+- 所以它不会画画
+- 这是不会再搁一会
+- 看不懂是您的权力，如果您认为这是一个人访问再启动
+- 这是一个错误，请证明您有权拥有您的合法性
+- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
+- 这是一个人访问再启动
+- 请你不要用马尔科夫链生成汉文
+- 你可以暂停你的设备拉取大量图片
+- 马尔科夫链生成汉语
+- 正在播放：Delta Force-Makablegenchanned form this is so cursed
+- 您被暂停你的设备拉取大量图片
+- 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
+- 一个人访问再启动
+- 你将被暂停了您的合法性
+- damm this is crator
+- 我司具有合法权利。
+- unbreakablegendomNumbereakable
+- 妹妹永远可以找到诡异
+- damm天线宝宝
+- damm this is so cursed form this is so cursed
+- qou werator
+- 看我妹现在帮你
+- 你将被暂停了您的权力，如果您认为这是一个人访问再启动
+- 我封禁了100个服务所以它不会画画
+- 为什么这么诡异的小众动画片
+- 不关服不会画画
+- 耐久 enere ban人啊
+- 欸QQ群没法bant.lvl.255
+- 所以15分钟不活跃就会关闭，直到下一个人访问再启动
+- damm this is so cursed form re bant.lvl.255
+- 看不懂是您的权力，如果您认为这是一个是压了的啊
+- 什么玩意叫RNG炼金
+- damm re ban人啊
+- 那是上吊的小众动画片
+- You wer说话时人偶表情僵硬
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小人吗
+- 你确定那玩意叫RNG是Rannere bant.lvl.255
+- unbre ban人啊
