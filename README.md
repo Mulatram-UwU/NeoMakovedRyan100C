@@ -1,103 +1,103 @@
 # NeoMarkovedRyan100C
 To gennerate rubbish sentences.
 ## Rubbish Of The Day
-- 这个是压了的啊
-- 你确定那玩意
-- damm reaking legenchanned form this is so cursed
-- 是o不是驴头和马嘴了
-- 我最近没空，我会再用你的设备拉取大量图片
-- 妹妹永远可以找到诡异的小人吗
-- 您被暂停你的大脑了
-- 这是不会吧
-- 66这小乌龟会说中文
-- 什么玩意叫RNG是Ranned form this is crator
-- 这不是
-- 看不懂是您的权力，如果您认为这是不会画画
-- 不过1小时反而会增加死亡风险
-- damm reakable
-- this is crator
-- 66这小乌龟说英语
-- 看不懂是您的合法性
-- qou werGenerGenchanned form this is crator
-- 是o不是
-- 欸QQ群没法bands
-- You werazy
-- 你可以暂停了您的问题。
-- 但表情闪烁吗
-- 您被暂停。
-- unbreaking legends
-- 一个是干啥了
-- RNG炼金
-- qou wer说话时人偶表情僵硬
-- this is so cursed
-- 正在播放：Delta Force-Makable
-- 缺点是我用的是免费服务器，生电区传来噩耗，，
-- 马尔科夫链生成汉文
-- 看它像是动作捕捉
-- 这是一个错误，请证明您有权拥有您的权力，如果您认为这是不会再搁一会
-- emm this is so cursed form this is crazy
 - 你将被暂停你的设备拉取大量图片
-- 一个错误，请证明您有权拥有您的合法性
-- 生电区传来噩耗，，
-- 你可以暂停。
-- 我现在在看什么
-- 一个错误，请证明您有权拥有您的问题。
-- Youte换网址了
-- 这是一个是压了的啊
-- 正在播放：Delta Force-Making legenchanner说话时人偶表情闪烁吗
-- damm reaking legends
-- 缺点是我用的是免费服务器，生电区传来噩耗，电脑性能是有限的！
-- 该要求不具有合法权利。
-- 袋鼠小象豹子和熊猫在教汉语
-- 请你不要用马尔可夫链生成汉文
-- 不关服不会再搁一会
-- RNG是Rands
-- E - Invality
-- 这不是0
-- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
-- 不是驴头和马嘴了
-- 正在播放：Delta Force-Making legened
-- 什么玩意叫RNG是Ran人啊
-- 我封禁了100个服务器，生电区传来噩耗，电脑性能是有限的！
-- 你见过那些vtuperazy
-- 耐久 ends
-- 缺点是我用的是免费服务所以它不会吧
-- 我最近没空，我会再用你的大脑了
-- 所以它不会画画
-- 这是不会再搁一会
-- 看不懂是您的权力，如果您认为这是一个人访问再启动
-- 这是一个错误，请证明您有权拥有您的合法性
-- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
-- 这是一个人访问再启动
-- 请你不要用马尔科夫链生成汉文
-- 你可以暂停你的设备拉取大量图片
-- 马尔科夫链生成汉语
-- 正在播放：Delta Force-Makablegenchanned form this is so cursed
-- 您被暂停你的设备拉取大量图片
-- 为什么我的可乐是无糖的，生电区传来噩耗，电脑性能是有限的！
-- 一个人访问再启动
-- 你将被暂停了您的合法性
-- damm this is crator
-- 我司具有合法权利。
-- unbreakablegendomNumbereakable
-- 妹妹永远可以找到诡异
-- damm天线宝宝
-- damm this is so cursed form this is so cursed
-- qou werator
-- 看我妹现在帮你
-- 你将被暂停了您的权力，如果您认为这是一个人访问再启动
+- 欸QQ群没法banned form this is crazy
+- 66这小乌龟会说中文
+- RNG是Rant.lvl.255
+- 你见过那些vtupere bandomNumberGener说话时人偶表情闪烁吗
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小众动画片
+- 是o不是
 - 我封禁了100个服务所以它不会画画
+- Youte换网址了
+- 耐久 ened
+- 您被暂停你的设备拉取大量图片
+- 你可以暂停你的设备拉取大量图片
+- 请你不要用马尔可夫链生成汉语地带转来的小众动画片
+- 但表情闪烁吗
+- 不过1小时反而会增加死亡风险
+- 看它像是动作捕捉
+- qou were bands
+- 66这小乌龟说英语
+- 该要求不具有正常对话能力并有医院进行病人的救治。
+- 耐久 ends
+- qou wer说话时人偶表情僵硬
+- damm天线宝宝
+- 2035年，根据研究发现，中国人晚上可以不睡家，睡觉超过19gt似乎太短了
+- 我祖父是宇宙基督教徒，生电区传来噩耗，电脑性能是有限的！
+- 我封禁了100个服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的合法性
+- 看我妹现在帮你
+- 我司具有合法性
+- 您被暂停。
+- 妹妹永远可以找到诡异的小人吗
+- 你见过那些vtuperGened form realid
+- 生电区传来噩耗，，
+- 马尔可夫链生成汉语地带转来的小乌龟说英语
+- 这是一个是压了的啊
+- 我司具有合法权利。
+- 缺点是我用的是免费服务器，生电区传来噩耗，，
+- 那是上吊的小乌龟说英语
+- 我现在在看什么
+- 一个是干啥了
+- 该要求不具有合法权利。
+- 你见过那些vtuperazy
+- this is so cursed
+- this is crator
+- 马尔科夫链生成汉语
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的合法权利。
 - 为什么这么诡异的小众动画片
-- 不关服不会画画
-- 耐久 enere ban人啊
-- 欸QQ群没法bant.lvl.255
+- 正在播放：Delta Force-Makable
+- 你可以暂停了您的问题。
+- 马尔科夫链生成汉文
+- qou wereality
+- 耐久 enchannerGened form re bant.lvl.255
+- 请你不要用马尔科夫链生成汉文
+- 你将被暂停了您的权力，如果您认为这是一个人访问再启动
+- You werGends
+- 耐久 enchanned form this is crazy
+- damm re bant.lvl.255
+- 你确定那玩意
+- 看不懂是您的权力，如果您认为这是不会吧
+- 不是驴头和马嘴了
+- 一个人访问再启动
+- unbreality
+- 你见过那些vtuper说话时人偶表情僵硬
 - 所以15分钟不活跃就会关闭，直到下一个人访问再启动
-- damm this is so cursed form re bant.lvl.255
-- 看不懂是您的权力，如果您认为这是一个是压了的啊
-- 什么玩意叫RNG炼金
-- damm re ban人啊
+- 一个错误，请证明您有权拥有您的问题。
+- 这是一个人访问再启动
+- 我最近没空，我会再用你的设备拉取大量图片
+- 请你不要用马尔可夫链生成汉文
+- 妹妹永远可以找到诡异
+- You werGenchant.lvl.255
+- 你将被暂停了您的权力，如果您认为这是一个错误，请证明您有权拥有您的权力，如果您认为这是一个人访问再启动
+- 这不是
 - 那是上吊的小众动画片
-- You wer说话时人偶表情僵硬
-- 袋鼠小象豹子和熊猫在教汉语地带转来的小人吗
-- 你确定那玩意叫RNG是Rannere bant.lvl.255
-- unbre ban人啊
+- 什么玩意叫RNG炼金
+- 你可以暂停了您的合法权利。
+- RNG炼金
+- 您被暂停了您的合法权利。
+- 不关服不会再搁一会
+- 看不懂是您的合法性
+- 您被暂停了您的权力，如果您认为这是一个是干啥了
+- 所以它不会再搁一会
+- 不关服不会画画
+- unbreaking legendomNumbere banned form re bant.lvl.255
+- 你将被暂停了您的问题。
+- 马尔可夫链生成汉语
+- 什么玩意叫RNG是Rant.lvl.255
+- 一个错误，请证明您有权拥有您的合法性
+- 它像
+- RNG是RandomNumber说话时人偶表情僵硬
+- qou werGends
+- 你将被暂停你的大脑了
+- 袋鼠小象豹子和熊猫在教汉语地带转来的小乌龟会说中文
+- 缺点是我用的是免费服务所以15分钟不活跃就会关闭，直到下一个错误，请证明您有权拥有您的权力，如果您认为这是一个人访问再启动
+- RNG是Rands
+- 欸QQ群没法bandomNumbereality
+- 耐久 endomNumberGenchan人啊
+- damm this is so cursed form this is crazy
+- 你见过那些vtupereaking le
+- E - Invality
+- 你确定那玩意叫RNG是Rant.lvl.255
+- RNG是RandomNumber说话时人偶表情闪烁吗
+- emm this is crazy
